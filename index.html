@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRUD Productos</title>
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <div class="container py-4">
+    <h1 class="mb-4">Gestión de Productos</h1>
+
+    <div class="card p-3 mb-4">
+      <h5 id="tituloForm">Agregar producto</h5>
+      <form id="formProducto" class="row g-3">
+        <input type="hidden" id="productoId">
+
+        <div class="col-md-5">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" id="nombre" class="form-control" required>
+        </div>
+
+        <div class="col-md-3">
+          <label for="precio" class="form-label">Precio</label>
+          <input type="number" step="0.01" id="precio" class="form-control" required>
+        </div>
+
+        <div class="col-md-2">
+          <label for="stock" class="form-label">Stock</label>
+          <input type="number" id="stock" class="form-control" required>
+        </div>
+
+        <div class="col-md-2 d-flex align-items-end gap-2">
+          <button type="submit" id="btnGuardar" class="btn btn-primary w-100">Guardar</button>
+          <button type="button" id="btnCancelar" class="btn btn-secondary d-none">Cancelar</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="table-responsive">
+      <table class="table table-striped table-bordered align-middle">
+        <thead class="table-dark">
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Precio</th>
+            <th>Stock</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tablaProductos"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="app.js"></script>
+</body>
+</html>
