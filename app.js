@@ -1,4 +1,4 @@
-const API_URL = "http://crudproductos.atwebpages.com/API";
+const API_URL = "http://crudproductos.atwebpages.com/api";
 
 const formProducto = document.getElementById("formProducto");
 const productoId = document.getElementById("productoId");
