@@ -15,7 +15,7 @@
     <div class="card p-3 mb-4">
       <h5 id="tituloForm">Agregar producto</h5>
       <form id="formProducto" class="row g-3">
-        <input type="hidden" id="productoId">
+        <input type="hidden" id="idProducto">
 
         <div class="col-md-5">
           <label for="nombre" class="form-label">Nombre</label>
@@ -34,7 +34,7 @@
 
         <div class="col-md-2 d-flex align-items-end gap-2">
           <button type="submit" id="btnGuardar" class="btn btn-primary w-100">Guardar</button>
-          <button type="button" id="btnCancelar" class="btn btn-secondary d-none">Cancelar</button>
+          <button type="button" id="btnCancelar" class="btn btn-secondary d-none" onclick="cancelarEdicion()">Cancelar</button>
         </div>
       </form>
     </div>
@@ -50,7 +50,7 @@
             <th>Acciones</th>
           </tr>
         </thead>
-        <tbody id="tablaProductos"></tbody>
+        <tbody id="cuerpoTabla"></tbody>
       </table>
     </div>
   </div>
