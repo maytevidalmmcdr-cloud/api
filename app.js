@@ -1,4 +1,5 @@
-const API_URL = "http://crudproductos.atwebpages.com/API";
+const API_URL = "/api";
+
 const formProducto = document.getElementById("formProducto");
 const productoId = document.getElementById("productoId");
 const nombreInput = document.getElementById("nombre");
@@ -15,10 +16,6 @@ document.addEventListener("DOMContentLoaded", () => {
 async function obtenerProductos() {
   try {
     const res = await fetch(`${API_URL}/seleccionarTodos.php`);
-
-
-
-
     const data = await res.json();
 
     tablaProductos.innerHTML = "";
