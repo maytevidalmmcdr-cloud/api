@@ -1,0 +1,2 @@
+/api2/*  http://crudproductos.atwebpages.com/version2/:splat  200
+/api/*   http://crudproductos.atwebpages.com/api/:splat       200
