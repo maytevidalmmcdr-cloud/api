@@ -1,4 +1,4 @@
-const API_URL = "/api3/api.php";
+const API_URL = "/api3/api3.php";
 
 document.addEventListener("DOMContentLoaded", () => {
     listarProductos();
